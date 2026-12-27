@@ -1,0 +1,14 @@
+@font-face {
+    font-family: "Rouge Script";
+    src: url("./asstes/fonts/RougeScript-Regular.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: rgba(0, 0, 0, 0.9);
+}

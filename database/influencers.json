@@ -1,0 +1,102 @@
+{
+    "influencers": [
+        {
+            "name": "Weronika Sowa",
+            "nickname": "wersow",
+            "description": "",
+            "profile": "./data/wersow/profile.jpg",
+            "banner": "./data/banner.jpg",
+            "tags": null,
+            "pictures": [],
+            "ai": [],
+            "previews": {
+                "profile": "./data/wersow/previews/profile.jpg",
+                "banner": "./data/wersow/previews/banner.jpg"
+            }
+        },
+        {
+            "name": "Natalia Karczmarczyk",
+            "nickname": "natalia.karczmarczyk",
+            "description": "",
+            "profile": "./data/natalia.karczmarczyk/profile.jpg",
+            "banner": "./data/banner.jpg",
+            "tags": null,
+            "pictures": [],
+            "ai": [],
+            "previews": {
+                "profile": "./data/natalia.karczmarczyk/previews/profile.jpg",
+                "banner": "./data/natalia.karczmarczyk/previews/banner.jpg"
+            }
+        },
+        {
+            "name": "Julia Żugaj",
+            "nickname": "juliazugaj",
+            "description": "",
+            "profile": "./data/juliazugaj/profile.jpg",
+            "banner": "./data/banner.jpg",
+            "tags": null,
+            "pictures": [],
+            "ai": [],
+            "previews": {
+                "profile": "./data/juliazugaj/previews/profile.jpg",
+                "banner": "./data/juliazugaj/previews/banner.jpg"
+            }
+        },
+        {
+            "name": "Julia Kostera",
+            "nickname": "juliakostera",
+            "description": "",
+            "profile": "./data/juliakostera/profile.jpg",
+            "banner": "./data/banner.jpg",
+            "tags": null,
+            "pictures": [],
+            "ai": [],
+            "previews": {
+                "profile": "./data/juliakostera/previews/profile.jpg",
+                "banner": "./data/juliakostera/previews/banner.jpg"
+            }
+        },
+        {
+            "name": "Adrianna Krysian",
+            "nickname": "adrianna.krysian",
+            "description": "",
+            "profile": "./data/adrianna.krysian/profile.jpg",
+            "banner": "./data/banner.jpg",
+            "tags": null,
+            "pictures": [],
+            "ai": [],
+            "previews": {
+                "profile": "./data/adrianna.krysian/previews/profile.jpg",
+                "banner": "./data/adrianna.krysian/previews/banner.jpg"
+            }
+        },
+        {
+            "name": "Patrycja Mołczanow",
+            "nickname": "lilymolczanow",
+            "description": "",
+            "profile": "./data/lilymolczanow/profile.jpg",
+            "banner": "./data/banner.jpg",
+            "tags": null,
+            "pictures": [],
+            "ai": [],
+            "previews": {
+                "profile": "./data/lilymolczanow/previews/profile.jpg",
+                "banner": "./data/lilymolczanow/previews/banner.jpg"
+            }
+        },
+        {
+            "name": "Vanessa Rojewska",
+            "nickname": "vanessarojewska",
+            "description": "",
+            "profile": "./data/vanessarojewska/profile.jpg",
+            "banner": "./data/banner.jpg",
+            "tags": null,
+            "pictures": [],
+            "ai": [],
+            "previews": {
+                "profile": "./data/vanessarojewska/previews/profile.jpg",
+                "banner": "./data/vanessarojewska/previews/banner.jpg"
+            }
+        }
+    ]
+}

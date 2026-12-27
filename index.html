@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+    <head>
+        <title>PolishInfluencers</title>
+
+        <style>
+            @font-face {
+                font-family: "Rouge Script";
+                src: url("./app/asstes/fonts/RougeScript-Regular.ttf");
+            }
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                width: 100vw;
+                height: 100vh;
+
+                background-image: url(./app/asstes/images/background.jpg);
+                background-position: center;
+                background-size: cover;
+
+                box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.5);
+            }
+
+            .overlay {
+                display: flex;
+
+                justify-content: center;
+                align-items: center;
+
+                gap: 32px;
+
+                width: 100vw;
+                height: 100vh;
+
+                padding: 32px 0;
+
+                background: linear-gradient(
+                    90deg,
+                    rgba(0, 0, 0, 0.75),
+                    rgba(0, 0, 0, 0)
+                );
+            }
+
+            .window {
+                display: flex;
+                flex-direction: column;
+
+                justify-content: center;
+                align-items: center;
+
+                width: 360px;
+                height: 100%;
+
+                background-color: rgba(255, 255, 255, 0.05);
+                backdrop-filter: blur(8px);
+
+                border: solid 1px rgba(255, 255, 255, 0.5);
+                border-radius: 32px;
+            }
+            
+            .title {
+                width: 100%;
+                height: 64px;
+
+                padding: 8px;
+                margin-bottom: auto;
+
+                font-family: "Segoe UI", sans-serif;
+                color: whitesmoke;
+                text-align: center;
+
+                border-bottom: solid 1px rgba(255, 255, 255, 0.5);
+            }
+
+            .title span {
+                font-family: "Rouge Script";
+            }
+
+            .footer {
+                display: flex;
+                flex-direction: column;
+
+                justify-content: center;
+                align-items: center;
+
+                gap: 4px;
+
+                width: 100%;
+                height: 64px;
+
+                margin-top: auto;
+
+                font-family: "Segoe UI", sans-serif;
+                color: whitesmoke;
+                text-align: center;
+
+                border-top: solid 1px rgba(255, 255, 255, 0.5);
+            }
+
+            .warning {
+                display: flex;
+
+                justify-content: center;
+                align-items: center;
+
+                gap: 4px;
+
+                width: 100%;
+
+                font-family: "Segoe UI", sans-serif;
+                font-size: 32px;
+                color: whitesmoke;
+                text-align: center;
+            }
+
+            .description {
+                display: flex;
+
+                justify-content: center;
+                align-items: center;
+
+                gap: 4px;
+
+                width: 85%;
+
+                margin: 0 16px;
+
+                font-family: "Segoe UI", sans-serif;
+                font-size: 16px;
+                color: whitesmoke;
+                text-align: center;
+            }
+
+            .button {
+                display: flex;
+
+                justify-content: center;
+                align-items: center;
+
+                gap: 4px;
+
+                width: 85%;
+                height: 32px;
+
+                font-family: "Segoe UI", sans-serif;
+                color: whitesmoke;
+                text-align: center;
+                text-decoration: none;
+
+                background-color: rgba(255, 255, 255, 0.25);
+
+                border-radius: 16px;
+
+                margin-top: 16px;
+
+                transition: all 0.2s ease;
+            }
+
+            .button:hover {
+                background-color: rgba(255, 255, 255, 0.5);
+                transform: translateY(-4px);
+                font-weight: bold;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="overlay">
+            <div class="window">
+                <h1 class="title"><span>Polish</span>Influencers</h1>
+                <span class="warning">⚠️</span>
+                <p class="description">Treści na tej stronie są przeznaczone wyłącznie dla osób pełnoletnich (18+) 🔞.</p>
+                <a class="button" href="./app/index.html">PRZEJDŹ DALEJ</a>
+                <a class="button" href="about:blank">OPUŚĆ STRONĘ</a>
+                <span class="footer">Zaprojektowane i stworzone przez: <strong>@annielovesfeet</strong></span>
+            </div>
+        </div>
+    </body>
+</html>

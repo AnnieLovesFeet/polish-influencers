@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Panel administracyjny | PolishInfluencers</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <aside class="sidebar">
+            <a class="brand" href="../app/index.html">
+                <span class="brand-first">Polish</span><strong class="brand-second">Influencers</strong>
+            </a>
+
+            <nav class="sidebar-nav" aria-label="Nawigacja panelu">
+                <button class="sidebar-item active" type="button" data-view="dashboard">
+                    <span class="sidebar-icon" aria-hidden="true">⌂</span>
+                    Strona główna
+                </button>
+                <button class="sidebar-item" type="button" data-view="influencers">
+                    <span class="sidebar-icon" aria-hidden="true">◎</span>
+                    Influencerki
+                </button>
+                <button class="sidebar-item" type="button" data-view="catalogs">
+                    <span class="sidebar-icon" aria-hidden="true">▦</span>
+                    Katalogi
+                </button>
+            </nav>
+
+            <div class="sidebar-credit">
+                <span>Panel administracyjny</span>
+                <strong>Stworzony przez AI</strong>
+            </div>
+        </aside>
+
+        <main class="admin-main">
+            <section class="admin-view active" data-view-panel="dashboard">
+                <header class="admin-header">
+                    <div>
+                        <p class="eyebrow">Panel administracyjny</p>
+                        <h1>Witaj w PolishInfluencers</h1>
+                    </div>
+                    <a class="primary-button" href="../app/index.html" target="_blank">Otwórz stronę</a>
+                </header>
+
+                <div class="dashboard-grid">
+                    <article class="stat-card">
+                        <span class="stat-label">Influencerki</span>
+                        <strong id="dashboard-influencer-count">0</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-label">Zdjęcia</span>
+                        <strong id="dashboard-picture-count">0</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-label">Zdjęcia AI</span>
+                        <strong id="dashboard-ai-count">0</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span class="stat-label">Filmy</span>
+                        <strong id="dashboard-video-count">0</strong>
+                    </article>
+                </div>
+
+                <section class="dashboard-info">
+                    <h2>Co możesz tutaj zrobić?</h2>
+                    <p>Zarządzasz profilami influencerek, ich zdjęciami oraz materiałami AI. Zmiany zapisują się bezpośrednio w bazie danych projektu.</p>
+                    <button class="secondary-button" type="button" data-open-view="influencers">Przejdź do influencerów</button>
+                </section>
+            </section>
+
+            <section class="admin-view" data-view-panel="influencers">
+                <header class="admin-header">
+                    <div>
+                        <p class="eyebrow">Zarządzanie treścią</p>
+                        <h1>Influencerki</h1>
+                    </div>
+                    <div class="header-actions">
+                        <button id="sync-images" class="secondary-button" type="button">
+                            Skanuj zdjęcia
+                        </button>
+                        <button id="add-influencer" class="primary-button" type="button">
+                            Dodaj influencerkę
+                        </button>
+                    </div>
+                </header>
+
+                <section class="management">
+                    <div class="management-toolbar">
+                        <input id="influencer-search" type="search" placeholder="Szukaj influencerki" aria-label="Szukaj influencerki">
+                        <span id="influencer-count"></span>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Influencerka</th>
+                                    <th>Nickname</th>
+                                    <th>Tagi</th>
+                                    <th>Strona</th>
+                                    <th>Akcje</th>
+                                </tr>
+                            </thead>
+                            <tbody id="influencer-table"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </section>
+
+            <section class="admin-view" data-view-panel="catalogs">
+                <header class="admin-header">
+                    <div>
+                        <p class="eyebrow">Zarządzanie treścią</p>
+                        <h1>Katalogi</h1>
+                    </div>
+                </header>
+                <section class="dashboard-info">
+                    <h2>Sekcja katalogów</h2>
+                    <p>Tu będzie można zarządzać katalogami i folderami zdjęć.</p>
+                </section>
+            </section>
+        </main>
+
+        <dialog id="influencer-dialog">
+            <form id="influencer-form">
+                <div class="dialog-header">
+                    <h2 id="dialog-title">Dodaj influencerkę</h2>
+                    <button id="close-dialog" class="icon-button" type="button" aria-label="Zamknij">&times;</button>
+                </div>
+
+                <div class="form-grid">
+                    <label>
+                        Imię i nazwisko
+                        <input name="name" required>
+                    </label>
+                    <label>
+                        Nickname
+                        <input name="nickname" required>
+                    </label>
+                    <label class="full-width">
+                        Opis
+                        <textarea name="description" rows="4"></textarea>
+                    </label>
+                    <label>
+                        Zdjęcie profilowe
+                        <input name="profile" placeholder="../database/data/profile.jpg">
+                    </label>
+                    <label>
+                        Baner
+                        <input name="banner" placeholder="../database/data/banner.jpg">
+                    </label>
+                    <label class="full-width">
+                        Tagi (oddzielone przecinkami)
+                        <input name="tags" placeholder="modelka, celebrytka">
+                    </label>
+                    <div class="upload-grid full-width">
+                        <label class="dropzone" data-type="pictures">
+                            <input type="file" name="pictures" accept="image/*" multiple>
+                            <strong>Zdjęcia</strong>
+                            <span>Przeciągnij obrazy — zostaną zapisane jako JPG</span>
+                            <div class="dropzone-preview"></div>
+                        </label>
+                        <label class="dropzone" data-type="ai">
+                            <input type="file" name="ai" accept="image/*" multiple>
+                            <strong>Zdjęcia AI</strong>
+                            <span>Przeciągnij obrazy — zostaną zapisane jako JPG</span>
+                            <div class="dropzone-preview"></div>
+                        </label>
+                        <label class="dropzone" data-type="videos">
+                            <input type="file" name="videos" accept="video/*" multiple>
+                            <strong>Filmy</strong>
+                            <span>Przeciągnij filmy — zostaną zapisane jako MP4</span>
+                            <div class="dropzone-preview"></div>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="dialog-actions">
+                    <button id="cancel-dialog" class="secondary-button" type="button">Anuluj</button>
+                    <button class="primary-button" type="submit">Zapisz</button>
+                </div>
+            </form>
+        </dialog>
+
+        <script src="admin.js"></script>
+    </body>
+</html>

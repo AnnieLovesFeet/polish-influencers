@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+    <head>
+        <title>PolishInfluencers</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="app.css">
+        <link rel="stylesheet" href="components/Nav/Nav.css">
+        <link rel="stylesheet" href="components/Cum/Cum.css">
+        <link rel="stylesheet" href="components/Lightbox/Lightbox.css">
+        <link rel="stylesheet" href="components/Header/Header.css">
+        <link rel="stylesheet" href="components/Influencers/Influencers.css">
+        <link rel="stylesheet" href="components/Catalogs/Catalog.css">
+        <link rel="stylesheet" href="components/Games/Games.css">
+        <link rel="stylesheet" href="components/Footer/Footer.css">
+    </head>
+
+    <body>
+        <nav id="nav"></nav>
+        <div id="cum"></div>
+        <header id="header"></header>
+
+        <section class="about">
+            <h2 class="title">Poznaj PolishInfluencers</h2>
+            <p class="description">
+                PolishInfluencers powstało, by ułatwić wszystkim tym, którzy poszukują zdjęć, filmów, ale również inspiracji, jeśli chodzi o postacie do RP opartych na polskich influencerkach, aktorkach i celebrytkach. Naszym celem jest stworzenie miejsca, w którym znajdziesz różnorodne materiały, inspiracje oraz pomysły, które pomogą Ci rozwijać swoje postacie i nadawać im wyjątkowy charakter. Niezależnie od tego, czy szukasz konkretnej twarzy, czy dopiero szukasz inspiracji – jesteśmy tutaj, aby Ci to ułatwić.
+            </p>
+            <div class="tiles">
+                <div class="tile">
+                    <span class="icon" aria-hidden="true">▧</span>
+                    <p class="description">Rozbudowane galerię złożone z ciężko dostępnych, unikalnych zdjęć i filmów.</p>
+                </div>
+                <div class="tile">
+                    <span class="icon" aria-hidden="true">✦</span>
+                    <p class="description">Starannie przygotowane Fap Foldery, składające się tylko z najgorętszych ujęć.</p>
+                </div>
+                <div class="tile">
+                    <span class="icon" aria-hidden="true">※</span>
+                    <p class="description">Oryginalne gry stworzone z myślą o fanach polskich influencerek.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="influencers"></section>
+        <section id="catalogs"></section>
+        <section id="games"></section>
+        <footer id="footer"></footer>
+        
+        <script src="components/Nav/Nav.js"></script>
+        <script src="components/Lightbox/Lightbox.js"></script>
+        <script src="components/Cum/Cum.js"></script>
+        <script src="components/Header/Header.js"></script>
+        <script src="components/Catalogs/Catalogs.js"></script>
+        <script src="components/Games/Games.js"></script>
+        <script src="components/Footer/Footer.js"></script>
+        <script>
+            Nav("Polish", "Influencers");
+            Cum();
+            Header(
+                "Polish Influencers",
+                "Największa strona w Polsce poświęcona influencerkom, piosenkarkom i celebrytkom.",
+                "100vh",
+                "./asstes/images/background.jpg",
+                "Instagram @alena_omovych"
+            );
+            Catalogs();
+            Games();
+            Footer("Polish", "Influencers", "annielovesfeet")
+        </script>
+        <script type="module">
+            import Influencers from "./components/Influencers/Influencers.js";
+            Influencers();
+        </script>
+    </body>
+</html>

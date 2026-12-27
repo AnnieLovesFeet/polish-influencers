@@ -1,0 +1,82 @@
+.about {
+    width: 100%;
+    min-height: 50vh;
+
+    padding: 64px 256px;
+
+    border-bottom: solid 1px rgba(255, 255, 255, 0.25);
+}
+
+.about .title {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    color: whitesmoke;
+}
+
+.about .description {
+    width: 50%;
+    margin-right: auto;
+
+    font-family: "Segoe UI", sans-serif;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.about .tiles {
+    display: flex;
+
+    gap: 16px;
+
+    margin-top: 16px;
+}
+
+.about .tiles .tile {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: auto;
+
+    aspect-ratio: 5/3;
+
+    border-radius: 16px;
+
+    background-color: rgba(255, 255, 255, 0.25);
+
+    border: solid 1px rgba(255, 255, 255, 0.75);
+}
+
+.about .tiles .tile .icon {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 64px;
+    height: 64px;
+
+    margin-bottom: 8px;
+
+    border-radius: 16px;
+
+    color: whitesmoke;
+    font-size: 28px;
+
+    background-color: rgba(0, 0, 0, 0.75);
+    border: solid 1px rgba(255, 255, 255, 0.75);
+}
+
+.about .tiles .tile .description {
+    width: 100%;
+
+    text-align: center;
+
+    font-family: "Segoe UI", sans-serif;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.75);
+}

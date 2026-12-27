@@ -1,0 +1,73 @@
+.lightbox:not(.cum-lightbox) {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 64px;
+    background-color: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(8px);
+}
+
+.lightbox:not(.cum-lightbox) .lightbox-image {
+    max-width: 90vw;
+    max-height: 88vh;
+    border-radius: 8px;
+    object-fit: contain;
+}
+
+.lightbox:not(.cum-lightbox) .lightbox-button {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: whitesmoke;
+    font-family: "Segoe UI", sans-serif;
+    font-size: 28px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+}
+
+.lightbox:not(.cum-lightbox) .lightbox-button:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.lightbox:not(.cum-lightbox) .lightbox-close {
+    top: 16px;
+    right: 16px;
+}
+
+.lightbox:not(.cum-lightbox) .lightbox-previous,
+.lightbox:not(.cum-lightbox) .lightbox-next {
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.lightbox:not(.cum-lightbox) .lightbox-previous {
+    left: 16px;
+}
+
+.lightbox:not(.cum-lightbox) .lightbox-next {
+    right: 16px;
+}
+
+@media (max-width: 600px) {
+    .lightbox:not(.cum-lightbox) {
+        padding: 56px 16px;
+    }
+
+    .lightbox:not(.cum-lightbox) .lightbox-previous {
+        left: 8px;
+    }
+
+    .lightbox:not(.cum-lightbox) .lightbox-next {
+        right: 8px;
+    }
+}
