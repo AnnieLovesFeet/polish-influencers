@@ -21,6 +21,8 @@
     font-family: "Segoe UI", sans-serif;
     font-size: 16px;
     color: rgba(255, 255, 255, 0.75);
+
+    text-align: center;
 }
 
 #games .comming-soon {
@@ -42,4 +44,17 @@
     border-radius: 16px;
     
     width: 100%;
+    text-align: center;
+}
+
+@media (max-width: 1200px) {
+    #games {
+        padding: 32px 64px;
+    }
+}
+
+@media (max-width: 600px) {
+    #games {
+        padding: 16px 16px;
+    }
 }

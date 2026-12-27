@@ -59,3 +59,15 @@
     font-size: 16px;
     color: rgba(255, 255, 255, 0.5);
 }
+
+@media (max-width: 1200px) {
+    #header .overlay {
+        padding: 32px 64px;
+    }
+}
+
+@media (max-width: 600px) {
+    #header .overlay {
+        padding: 16px 16px;
+    }
+}

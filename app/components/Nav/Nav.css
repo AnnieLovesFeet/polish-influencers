@@ -35,3 +35,16 @@
     font-weight: bold;
     color: whitesmoke;
 }
+
+
+@media (max-width: 1200px) {
+    #nav {
+        padding: 0 64px;
+    }
+}
+
+@media (max-width: 600px) {
+    #nav {
+        padding: 0 16px;
+    }
+}

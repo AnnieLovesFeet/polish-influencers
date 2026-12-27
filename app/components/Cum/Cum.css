@@ -79,3 +79,17 @@
     font-weight: bold;
     color: whitesmoke;
 }
+
+@media (max-width: 1200px) {
+    #cum {
+        top: 80px;
+        right: 64px;
+    }
+}
+
+@media (max-width: 600px) {
+    #cum {
+        top: 80px;
+        right: 16px;
+    }
+}
